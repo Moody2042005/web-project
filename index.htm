@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lifestyle Store | Home</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+
+    <!-- jQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+        /* Additional inline styles for index.html */
+        .hero-section {
+            background: linear-gradient(rgb(0, 0, 0, 0.7), rgb(0, 0, 0, 0.7)), url('images/banner.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 150px 0;
+            text-align: center;
+            margin-top: -20px;
+        }
+
+        .hero-title {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero-subtitle {
+            font-size: 24px;
+            margin-bottom: 30px;
+            color: #f8f8f8;
+        }
+
+        .feature-box {
+            padding: 30px;
+            text-align: center;
+            margin: 20px 0;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            background-color: #fff;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            min-height: 300px;
+        }
+
+        .feature-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .feature-icon {
+            font-size: 60px;
+            color: #337ab7;
+            margin-bottom: 20px;
+        }
+
+        .category-card {
+            margin-bottom: 30px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .category-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .category-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .category-content {
+            padding: 20px;
+            background-color: white;
+        }
+
+        .category-title {
+            color: #337ab7;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .testimonial {
+            background-color: #f9f9f9;
+            padding: 40px 0;
+            margin: 50px 0;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .testimonial-author {
+            font-weight: bold;
+            color: #337ab7;
+        }
+
+        .cta-section {
+            background-color: #337ab7;
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+            margin: 50px 0;
+        }
+
+        .cta-title {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .cta-button {
+            background-color: white;
+            color: #337ab7;
+            border: 2px solid white;
+            padding: 12px 40px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background-color: transparent;
+            color: white;
+        }
+
+        .footer {
+            background-color: #222;
+            color: #9d9d9d;
+            padding: 40px 0;
+            margin-top: 50px;
+        }
+
+        .footer-links a {
+            color: #9d9d9d;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .social-icons {
+            margin-top: 20px;
+        }
+
+        .social-icons a {
+            color: #9d9d9d;
+            font-size: 24px;
+            margin: 0 10px;
+            transition: color 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            color: #337ab7;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-inverse navbar-fixed-top">
+        <div class="container">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar"
+                    aria-label="Toggle navigation" title="Open/Close menu">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="sr-only">Toggle navigation</span>
+                </button>
+                <a class="navbar-brand" href="index.html">Lifestyle Store</a>
+            </div>
+            <div class="collapse navbar-collapse" id="myNavbar">
+                <ul class="nav navbar-nav navbar-right">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.php">Products</a></li>
+                    <li><a href="login.php"><span class="glyphicon glyphicon-log-in"></span> Login</a></li>
+                    <li><a href="signup.php"><span class="glyphicon glyphicon-user"></span> Sign Up</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <div class="container">
+            <h1 class="hero-title">Welcome to Lifestyle Store</h1>
+            <p class="hero-subtitle">Your one-stop destination for premium lifestyle products</p>
+            <a href="products.php" class="btn btn-danger btn-lg">Shop Now</a>
+            <a href="signup.php" class="btn btn-default btn-lg">Join Now</a>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="container" style="margin-top: 80px; margin-bottom: 50px;">
+        <div class="row text-center">
+            <div class="col-md-12">
+                <h2>Why Choose Lifestyle Store?</h2>
+                <p class="lead" style="margin-bottom: 50px;">We offer the best shopping experience with premium products
+                    and exceptional service</p>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-4">
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fa fa-shield"></i>
+                    </div>
+                    <h3>Premium Quality</h3>
+                    <p>All our products are sourced from trusted brands and manufacturers, ensuring the highest quality
+                        standards.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fa fa-truck"></i>
+                    </div>
+                    <h3>Fast Delivery</h3>
+                    <p>We deliver to your doorstep within 3-5 business days. Free shipping on orders above ₹5000.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fa fa-credit-card"></i>
+                    </div>
+                    <h3>Secure Payment</h3>
+                    <p>100% secure payment options. We support all major credit/debit cards and net banking.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Categories Section -->
+    <div class="container" style="margin-bottom: 50px;">
+        <div class="row text-center">
+            <div class="col-md-12">
+                <h2>Shop By Category</h2>
+                <p class="lead" style="margin-bottom: 40px;">Explore our wide range of premium lifestyle products</p>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-3 col-sm-6">
+                <a href="products.php?category=Watch" style="text-decoration: none;">
+                    <div class="category-card">
+                        <img src="images/watch.jpg" alt="Watches">
+                        <div class="category-content">
+                            <h4 class="category-title">Watches</h4>
+                            <p>Luxury and casual watches from top brands</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <a href="products.php?category=Camera" style="text-decoration: none;">
+                    <div class="category-card">
+                        <img src="images/camera.jpg" alt="Cameras">
+                        <div class="category-content">
+                            <h4 class="category-title">Cameras</h4>
+                            <p>Professional cameras and accessories</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <a href="products.php?category=Mobile" style="text-decoration: none;">
+                    <div class="category-card">
+                        <img src="images/phone1.jpg" alt="Mobile Phones">
+                        <div class="category-content">
+                            <h4 class="category-title">Mobile Phones</h4>
+                            <p>Latest smartphones from top brands</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <a href="products.php?category=Clothing" style="text-decoration: none;">
+                    <div class="category-card">
+                        <img src="images/shirt.jpg" alt="Clothing">
+                        <div class="category-content">
+                            <h4 class="category-title">Clothing</h4>
+                            <p>Premium shirts and clothing items</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <div class="testimonial">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-12">
+                    <h2>What Our Customers Say</h2>
+                </div>
+            </div>
+
+            <div class="row" style="margin-top: 40px;">
+                <div class="col-md-4">
+                    <div class="text-center">
+                        <p class="testimonial-text">"Excellent service and premium quality products. My watch arrived in
+                            perfect condition!"</p>
+                        <p class="testimonial-author">- Rajesh Kumar</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="text-center">
+                        <p class="testimonial-text">"The camera I bought exceeded my expectations. Great customer
+                            support too!"</p>
+                        <p class="testimonial-author">- Priya Sharma</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="text-center">
+                        <p class="testimonial-text">"Fast delivery and secure packaging. Will definitely shop here
+                            again!"</p>
+                        <p class="testimonial-author">- Amit Patel</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Call to Action -->
+    <div class="cta-section">
+        <div class="container">
+            <h2 class="cta-title">Ready to Upgrade Your Lifestyle?</h2>
+            <p style="font-size: 18px; margin-bottom: 30px;">Join thousands of satisfied customers who shop with us</p>
+            <a href="signup.php" class="btn cta-button">Create Free Account</a>
+            <a href="products.php" class="btn btn-default btn-lg"
+                style="margin-left: 20px; border-color: white; color: white;">Browse Products</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h4>Lifestyle Store</h4>
+                    <p>Your premium destination for lifestyle products. Quality, trust, and satisfaction guaranteed.</p>
+                </div>
+
+                <div class="col-md-4">
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="index.html">Home</a><br>
+                        <a href="products.php">Products</a><br>
+                        <a href="login.php">Login</a><br>
+                        <a href="signup.php">Sign Up</a>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <h4>Contact Us</h4>
+                    <p><i class="fa fa-map-marker"></i> 123 Lifestyle Street, Mumbai, India</p>
+                    <p><i class="fa fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fa fa-envelope"></i> info@lifestylestore.com</p>
+
+                    <div class="social-icons">
+                        <a href="#"><i class="fa fa-facebook"></i></a>
+                        <a href="#"><i class="fa fa-twitter"></i></a>
+                        <a href="#"><i class="fa fa-instagram"></i></a>
+                        <a href="#"><i class="fa fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <hr style="border-color: #444; margin: 30px 0;">
+
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <p>&copy; 2023 Lifestyle Store. All Rights Reserved. | Designed with ❤️ for lifestyle enthusiasts
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript for smooth scrolling and animations -->
+    <script>
+        $(document).ready(function () {
+            // Smooth scrolling for anchor links
+            $('a[href^="#"]').on('click', function (event) {
+                var target = $(this.getAttribute('href'));
+                if (target.length) {
+                    event.preventDefault();
+                    $('html, body').stop().animate({
+                        scrollTop: target.offset().top - 70
+                    }, 1000);
+                }
+            });
+
+            // Add animation to elements when they scroll into view
+            $(window).scroll(function () {
+                $('.feature-box, .category-card').each(function () {
+                    var elementTop = $(this).offset().top;
+                    var elementBottom = elementTop + $(this).outerHeight();
+                    var viewportTop = $(window).scrollTop();
+                    var viewportBottom = viewportTop + $(window).height();
+
+                    if (elementBottom > viewportTop && elementTop < viewportBottom) {
+                        $(this).addClass('animated');
+                    }
+                });
+            });
+
+            // Initialize animations on page load
+            $(window).trigger('scroll');
+        });
+    </script>
+</body>
+
+</html>
